@@ -1,0 +1,8 @@
+.te{
+    justify-content: center;
+   display: flex;
+   padding-top: 40px;
+   background-color: rgb(245,245,220);
+   overflow-y: auto;
+  
+}

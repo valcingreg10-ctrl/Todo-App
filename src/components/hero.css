@@ -1,0 +1,12 @@
+.hero{
+    background-image: url(https://shorturl.at/Wyh7P);
+    height: 640px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.m{
+   text-align: center;
+   background-color: beige;
+   padding-top: 40px;
+}
